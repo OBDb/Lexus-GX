@@ -16,3 +16,10 @@ test_cases:
   response: |-
     7582A10086220210402
     7582A21010305000000
+- expected_values:
+    GX_TID_2: RR
+    GX_TID_3: RL
+    GX_TID_4: FR
+  response: |-
+    7582A10086220210504
+    7582A21030201000000
