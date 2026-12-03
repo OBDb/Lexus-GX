@@ -154,6 +154,7 @@ supported_commands_by_ecu:
   - 019E:EXH_RATE
   - 01A6:ODO
   - 7E0.010D:VSS
+  - 7E0.012F:FLI
   - 7E0.015C:EOT
   - 7E0.0166:MAFA,MAFA_SUP,MAFB,MAFB_SUP
   "7E1":
@@ -524,7 +525,6 @@ unsupported_commands_by_ecu:
   - 7E0.0105:ECT
   - 7E0.010C:RPM
   - 7E0.0111:TP
-  - 7E0.012F:FLI
   - 7E0.0131:CLR_DIST
   - 7E0.0134:LAMBDA11_CURRENT,O2S11_CURRENT
   - 7E0.0143:LOAD_ABS
