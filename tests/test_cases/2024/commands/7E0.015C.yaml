@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     EOT: 20
   response: 7E803415C3C
+- expected_values:
+    EOT: 28
+  response: 7E803415C44
