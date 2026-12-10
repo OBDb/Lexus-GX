@@ -153,6 +153,7 @@ supported_commands_by_ecu:
   - 019D:FUEL_RATE_ALT,VFUEL_RATE
   - 019E:EXH_RATE
   - 01A6:ODO
+  - 7E0.0104:LOAD_PCT
   - 7E0.010C:RPM
   - 7E0.010D:VSS
   - 7E0.012F:FLI
@@ -525,7 +526,6 @@ unsupported_commands_by_ecu:
   - 7D2.7DA.221FA6
   - 7D2.7DA.22F19A
   "7E0":
-  - 7E0.0104:LOAD_PCT
   - 7E0.0105:ECT
   - 7E0.0111:TP
   - 7E0.0131:CLR_DIST
