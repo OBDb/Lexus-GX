@@ -9,13 +9,13 @@ test_cases:
     GX_ATF_TQC_T: 20
   response: 7E80661823AC03C00
 - expected_values:
+    GX_ATF_PAN_T: 20
+    GX_ATF_TQC_T: 21.25
+  response: 7E80661823C003D40
+- expected_values:
     GX_ATF_PAN_T: 21.875
     GX_ATF_TQC_T: 21.875
   response: 7E80661823DE03DE0
-- expected_values:
-    GX_ATF_PAN_T: 25
-    GX_ATF_TQC_T: 27.5
-  response: '7E806618241004380'
 - expected_values:
     GX_ATF_PAN_T: 82.5
     GX_ATF_TQC_T: 85
