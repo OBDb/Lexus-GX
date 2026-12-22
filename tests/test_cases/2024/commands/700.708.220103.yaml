@@ -1,9 +1,9 @@
 command_id: 700.708.220103
 test_cases:
 - expected_values:
-    GX_ENG_ODO_RAW: 34392
+    GX_ENG_ODO_RAW: 21112
     GX_ENG_ODO_UNIT: MI
-  response: '7080762010302008658'
+  response: '7080762010302005278'
 - expected_values:
     GX_ENG_ODO_RAW: 34557
     GX_ENG_ODO_UNIT: MI

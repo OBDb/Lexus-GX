@@ -1,8 +1,8 @@
 command_id: 701.709.22162B
 test_cases:
 - expected_values:
-    GX_ATF_THERMAL_DEGRAD_EST: 945
-  response: 7090562162B03B1
+    GX_ATF_THERMAL_DEGRAD_EST: 595
+  response: 7090562162B0253
 - expected_values:
     GX_ATF_THERMAL_DEGRAD_EST: 993
   response: 7090562162B03E1
