@@ -3,9 +3,9 @@ test_cases:
 - expected_values:
     GX_LAT_G: 0
     GX_LNG_G: 0
-    GX_STEER_ANGLE: -284.6
-    GX_YAW_RATE: -11
-  response: 7B807614700007574E2
+    GX_STEER_ANGLE: -405.2
+    GX_YAW_RATE: -16
+  response: 7B8076147000070702C
 - expected_values:
     GX_LAT_G: 0
     GX_LNG_G: 0
