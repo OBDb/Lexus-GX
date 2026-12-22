@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     GX_HVAC_SET_RAW: 41
   response: 7CC0462103629
+- expected_values:
+    GX_HVAC_SET_RAW: 106
+  response: 7CC046210366A
